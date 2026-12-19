@@ -2,7 +2,7 @@
   "login": "noqokhxnh",
   "level": 15,
   "overall": "SS",
-  "overallPercentile": 0.9861949779840008,
+  "overallPercentile": 0.9861986451411279,
   "layout": "bento",
   "class": {
     "name": "Novice",
@@ -13,9 +13,9 @@
   "stats": [
     {
       "code": "STR",
-      "value": 1320,
+      "value": 1321,
       "rank": "SS",
-      "percentile": 0.9832935968940894
+      "percentile": 0.9833140969086386
     },
     {
       "code": "AGI",
@@ -76,12 +76,12 @@
     {
       "id": "relentless",
       "tier": 2,
-      "value": 1320
+      "value": 1321
     },
     {
       "id": "unbroken",
       "tier": 3,
-      "value": 173
+      "value": 174
     },
     {
       "id": "night-owl",
@@ -151,7 +151,7 @@
     {
       "id": "diligent",
       "tier": 2,
-      "value": 292
+      "value": 293
     },
     {
       "id": "daily-grinder",
@@ -166,7 +166,7 @@
     {
       "id": "quest-hunter",
       "tier": 1,
-      "value": 131
+      "value": 132
     },
     {
       "id": "boss-slayer",
@@ -186,6 +186,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-19",
+        "cleared": 1,
+        "total": 3
+      },
       {
         "date": "2026-12-18",
         "cleared": 2,
@@ -480,7 +485,7 @@
     "perfectDays": 24,
     "run": 0,
     "bestRun": 5,
-    "questsDone": 131,
+    "questsDone": 132,
     "bosses": [
       "2026-12-14",
       "2026-12-07",
@@ -507,5 +512,5 @@
       "issue"
     ]
   },
-  "syncedAt": "2026-12-18T21:06:01.755Z"
+  "syncedAt": "2026-12-19T20:13:09.848Z"
 }
