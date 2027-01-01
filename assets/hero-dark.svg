@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="230" viewBox="0 0 840 230" role="img" aria-labelledby="t d">
   <title id="t">Khanh Nguyen — @noqokhxnh</title>
-  <desc id="d">Banner. Khanh Nguyen, developer. Linux-native tooling, Wayland shells and video pipelines.</desc>
+  <desc id="d">Banner. Khanh Nguyen, developer. @noqokhxnh, status online.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#111b26"/>
@@ -25,7 +25,6 @@
   <text x="64" y="57.5" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.5" fill="#7d8996" letter-spacing="1.1">~/noqokhxnh  ·  status: online</text>
 
   <text x="44" y="123" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="42" font-weight="700" fill="#ece8e1" letter-spacing="-0.8">Khanh Nguyen</text>
-  <text x="44" y="153" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13.5" fill="#94a1ae">Linux-native tooling · Wayland shells · video pipelines</text>
 
   <g>
     <rect x="44" y="175" width="58" height="27" rx="13.5" fill="#1b2836" stroke="#2c3b4b"/>
