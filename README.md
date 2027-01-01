@@ -83,7 +83,7 @@ machine:   arch, wayland, fish, kitty
 > Mày phải đợi thời gian mới biết được ai đúng, ai sai.
 > Còn việc tao làm là vẽ ra trước tương lai.
 >
-> - **noqokhxnh**
+> **noqokhxnh**
 
 
 </div>
