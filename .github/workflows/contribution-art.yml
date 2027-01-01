@@ -1,0 +1,18 @@
+name: contribution-art
+on:
+  schedule:
+    - cron: "30 16 * * *"   # 23:30 Asia/Ho_Chi_Minh
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  commit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Make today's commits
+        run: |
+          git config user.name "noqokhxnh"
+          git config user.email "khanhnoqo@gmail.com"
+          python3 contribution-art/bot.py
+          git push
