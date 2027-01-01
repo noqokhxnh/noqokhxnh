@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="230" viewBox="0 0 840 230" role="img" aria-labelledby="t d">
+  <title id="t">Khanh Nguyen — @noqokhxnh</title>
+  <desc id="d">Banner. Khanh Nguyen, developer. Linux-native tooling, Wayland shells and video pipelines.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#111b26"/>
+      <stop offset="0.55" stop-color="#0c141c"/>
+      <stop offset="1" stop-color="#151f2b"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.82" cy="0.05" r="0.8">
+      <stop offset="0" stop-color="#ff4655" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#ff4655" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1.1" fill="#ffffff" fill-opacity="0.055"/>
+    </pattern>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="839" height="229" rx="18" fill="url(#bg)" stroke="#1f2c3a"/>
+  <rect x="0.5" y="0.5" width="839" height="229" rx="18" fill="url(#grid)"/>
+  <rect x="0.5" y="0.5" width="839" height="229" rx="18" fill="url(#glow)"/>
+  <rect x="0.5" y="0.5" width="839" height="229" rx="18" fill="none" stroke="#2c3b4b" stroke-opacity="0.5"/>
+
+  <circle cx="50" cy="53" r="4" fill="#2fd98a"/>
+  <text x="64" y="57.5" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.5" fill="#7d8996" letter-spacing="1.1">~/noqokhxnh  ·  status: online</text>
+
+  <text x="44" y="123" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="42" font-weight="700" fill="#ece8e1" letter-spacing="-0.8">Khanh Nguyen</text>
+  <text x="44" y="153" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13.5" fill="#94a1ae">Linux-native tooling · Wayland shells · video pipelines</text>
+
+  <g>
+    <rect x="44" y="175" width="58" height="27" rx="13.5" fill="#1b2836" stroke="#2c3b4b"/>
+    <text x="58" y="193" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" fill="#d6dee6">Rust</text>
+    <rect x="110" y="175" width="74" height="27" rx="13.5" fill="#1b2836" stroke="#2c3b4b"/>
+    <text x="124" y="193" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" fill="#d6dee6">Python</text>
+    <rect x="192" y="175" width="70" height="27" rx="13.5" fill="#1b2836" stroke="#2c3b4b"/>
+    <text x="206" y="193" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" fill="#d6dee6">Kotlin</text>
+    <rect x="270" y="175" width="58" height="27" rx="13.5" fill="#1b2836" stroke="#2c3b4b"/>
+    <text x="284" y="193" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" fill="#d6dee6">QML</text>
+    <rect x="336" y="175" width="92" height="27" rx="13.5" fill="#1b2836" stroke="#2c3b4b"/>
+    <text x="350" y="193" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" fill="#d6dee6">TypeScript</text>
+  </g>
+
+  <g>
+    <rect x="516" y="44" width="280" height="158" rx="12" fill="#0a1118" stroke="#24323f"/>
+    <rect x="516" y="44" width="280" height="26" rx="12" fill="#0e1720"/>
+    <rect x="516" y="58" width="280" height="12" fill="#0e1720"/>
+    <circle cx="533" cy="57" r="3.6" fill="#ff4655"/>
+    <circle cx="545" cy="57" r="3.6" fill="#3a4a5a"/>
+    <circle cx="557" cy="57" r="3.6" fill="#3a4a5a"/>
+    <line x1="516" y1="70" x2="796" y2="70" stroke="#1c2836"/>
+
+    <text y="94" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5"><tspan x="534" fill="#ff4655" class="p">$</tspan><tspan x="546" fill="#8f9daa" class="c">whoami</tspan></text>
+    <text x="534" y="113" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" fill="#d6dee6">khanh · arch · wayland</text>
+    <text y="134" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5"><tspan x="534" fill="#ff4655" class="p">$</tspan><tspan x="546" fill="#8f9daa" class="c">ls ~/builds</tspan></text>
+    <text x="534" y="153" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" fill="#d6dee6">lucretia  lime  pixrelay</text>
+    <text x="534" y="172" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" fill="#d6dee6">scim-sdk</text>
+    <text x="534" y="191" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" fill="#ff4655">▍</text>
+  </g>
+</svg>
